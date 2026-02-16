@@ -1,0 +1,34 @@
+/* Scale 2: line-by-line size + fade gradient. Smallest = most faded, largest = least faded.
+   Font sizes capped so the longest line never wraps; each stanza preserved. */
+
+.container {
+    max-width: min(90vw, 1000px);
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 16px;
+    overflow-x: hidden;
+}
+
+.container p {
+    margin: 3px 0;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+/* Font scale: smallest → 36px max; opacity 0.28 → 1 */
+.container .line1  { font-size: 17px; opacity: 0.28; }
+.container .line2  { font-size: 18px; opacity: 0.33; }
+.container .line3  { font-size: 19px; opacity: 0.38; }
+.container .line4  { font-size: 20px; opacity: 0.43; }
+.container .line5  { font-size: 21px; opacity: 0.48; }
+.container .line6  { font-size: 22px; opacity: 0.53; margin-top: 1em; }   /* stanza 2 */
+.container .line7  { font-size: 23px; opacity: 0.58; }
+.container .line8  { font-size: 24px; opacity: 0.63; }
+.container .line9  { font-size: 25px; opacity: 0.68; }
+.container .line10 { font-size: 27px; opacity: 0.73; margin-top: 1em; }   /* stanza 3 */
+.container .line11 { font-size: 28px; opacity: 0.78; }
+.container .line12 { font-size: 29px; opacity: 0.83; }
+.container .line13 { font-size: 30px; opacity: 0.88; margin-top: 1em; }   /* stanza 4 */
+.container .line14 { font-size: 32px; opacity: 0.92; }
+.container .line15 { font-size: 34px; opacity: 0.96; }
+.container .line16 { font-size: 36px; opacity: 1; }

@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: "Adobe Jenson Pro", Georgia, serif;
+    background-color: #1C1000;
+    color: #fff
+}
+
+.back-button {
+    position: fixed;
+    top: 60px;
+    left: 100px;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 5px;
+    z-index: 100;
+}
+
+.back-button:hover {
+    opacity: 0.5;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: min(620px, 85vh);
+    min-height: 520px;
+}
+
+.container p {
+    position: absolute;
+    font-size: 20px;
+    margin: 0;
+}
+
+.container .line1 {
+    top: 24px;
+    left: 10%;
+}
+
+.container .line2 {
+    top: 56px;
+    left: 60%;
+}
+
+.container .line3 {
+    top: 88px;
+    left: 25%;
+}
+
+.container .line4 {
+    top: 120px;
+    left: 70%;
+}
+
+.container .line5 {
+    top: 152px;
+    left: 15%;
+}
+
+.container .line6 {
+    top: 208px;
+    left: 55%;
+}
+
+.container .line7 {
+    top: 240px;
+    left: 20%;
+}
+
+.container .line8 {
+    top: 272px;
+    left: 65%;
+}
+
+.container .line9 {
+    top: 304px;
+    left: 30%;
+}
+
+.container .line10 {
+    top: 360px;
+    left: 50%;
+}
+
+.container .line11 {
+    top: 392px;
+    left: 15%;
+}
+
+.container .line12 {
+    top: 424px;
+    left: 60%;
+}
+
+.container .line13 {
+    top: 476px;
+    left: 25%;
+}
+
+.container .line14 {
+    top: 508px;
+    left: 55%;
+}
+
+.container .line15 {
+    top: 540px;
+    left: 10%;
+}
+
+.container .line16 {
+    top: 600px;
+    left: 45%;
+}
+
+.navigation {
+    position: fixed;
+    bottom: 40px;
+    left: 110px;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-button {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 5px;
+}
+
+.nav-button:hover {
+    opacity: 0.5;
+}

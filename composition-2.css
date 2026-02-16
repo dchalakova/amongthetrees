@@ -1,0 +1,36 @@
+/* Composition 2: Four stanzas drifting like clouds, bouncing off edges */
+
+.page-main {
+    overflow: hidden;
+    padding: 0;
+}
+
+.drift-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.stanza {
+    position: absolute;
+    max-width: 320px;
+    font-family: "Adobe Jenson Pro", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #260B00;
+    margin: 0;
+    padding: 0;
+}
+
+.stanza p {
+    margin: 0 0 0.5em;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.stanza p:last-child {
+    margin-bottom: 0;
+}
